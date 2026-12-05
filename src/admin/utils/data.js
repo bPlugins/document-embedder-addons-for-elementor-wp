@@ -99,6 +99,21 @@ export const welcomeInfo = (adminUrl) => ({
 	},
 	changelogs: [
 		{
+			version: '1.2.4 25-Oct-26',
+			type: 'new',
+			list: [
+				'<strong>New:</strong> Added “iFrame Attribute Title” setting to customize iframe title attribute',
+			]
+		},
+		{
+			version: '1.2.3 18-Oct-26',
+			type: 'fix',
+			list: [
+				'<strong>Fix:</strong> Inline frame does not have a title attribute issue',
+				'<strong>Update:</strong> Freemius SDK version 2.13.5',
+			]
+		},
+		{
 			version: '1.2.2 06-Aug-26',
 			type: 'update',
 			list: [
