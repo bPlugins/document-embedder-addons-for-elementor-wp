@@ -99,6 +99,13 @@ export const welcomeInfo = (adminUrl) => ({
 	},
 	changelogs: [
 		{
+			version: '1.2.5 17-Dec-26',
+			type: 'Fix',
+			list: [
+				'<strong>Fix:</strong>Fixed JavaScript conflict with the standalone DearFlip plugin (`DFLIP.getOptions is not a function`) by registering DearFlip assets conditionally.',
+			]
+		},
+		{
 			version: '1.2.4 25-Oct-26',
 			type: 'new',
 			list: [
